@@ -1,15 +1,16 @@
 ---
-title: YOUR NAME
+---
+title: Tala Khaled
 ---
 
-# Hi, I'm tala 👋
+# Hi, I'm Tala 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/tala-khaled) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/tala-khaled)
 
 ---
 
@@ -17,17 +18,15 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+| 1 | Git Introduction | My first repository, learning to commit and push my code | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab01-git-introduction) |
+| 2 | Functions & Arrays | C++ functions that work on arrays | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab02-functions-arrays) |
+| 3 | Complexity Analysis | Measured how fast O(n), O(n²) and O(log n) algorithms run | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | A dynamic array list with insert, remove and search | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | A singly linked list with insert, delete and deep copy | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | A linked list stored inside an array, and recursive functions | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Stacks and queues with arrays and linked lists, and a bracket checker | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Sequential, binary and interpolation search, and hash tables | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort written from scratch | [view](https://github.com/tala-khaled/tala-khaled.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -52,4 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was Lab 9, Sorting. I wrote four different sorting algorithms, and when I ran them on 20,000 random numbers I could see the difference in speed myself: selection and insertion sort took over 100 milliseconds, while merge sort and quick sort took only a few. That made Big-O feel real to me, not just something written in a table.
